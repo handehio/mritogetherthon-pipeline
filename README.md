@@ -79,3 +79,10 @@ To measure a team's pipeline: *Actions → Profile → Run workflow*, with the
 number of its pull request. It runs `run_pipeline.sh` in the environment, on the
 same kind of GitHub runner for every team, and reports its exit status, wall
 time and peak memory in the run's summary.
+
+
+# Day 1 work submission notes
+
+- Sequence Milestone 1 is complete.
+- WIP: Day 1, remaining milestones.
+- Submitted after lecture started, because Hande was asking Anais for clarification. Thank you for understanding. 
