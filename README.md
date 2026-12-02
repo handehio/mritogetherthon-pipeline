@@ -85,4 +85,11 @@ time and peak memory in the run's summary.
 
 - Sequence Milestone 1 is complete.
 - WIP: Day 1, remaining milestones.
-- Submitted after lecture started, because Hande was asking Anais for clarification. Thank you for understanding. 
+- Submitted after lecture started, because Hande was asking Anais for clarification. Thank you for understanding.
+
+
+# Day 2 work submission notes
+
+- Sequence passes all milestones.
+- WIP: b-value optimization
+- Recon followed until step 4.
